@@ -16,7 +16,7 @@ Welcome to the code-convension wiki!
 
 * 명명 규칙
 
-  * Prefix : select, get, set, insert, update
+  * Prefix : select, insert, update, delete, get, set
   * Postfix : Info, List(s)
   * Option : By, From, With
 
