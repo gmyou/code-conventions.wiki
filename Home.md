@@ -14,10 +14,12 @@ Welcome to the code-convension wiki!
   * 좋은예) function memberLogin() {}
   * 나쁜예) function member_login() {} (`path`와 겹치지 않게 명명하여 빠른 검색에 의한 디버깅)
 
-* 조합
+* 명명 규칙
 
   * Prefix : select, get, set, insert, update
   * Postfix : Info, List(s)
   * Option : By, From, With
 
     * 좋은예) function selectMemberInfoByIdx() {}
+
+* Private Method의 경우 앞에 `_`를 붙인다 
