@@ -30,6 +30,11 @@ Welcome to the code-convension wiki!
 
 * 모델은 `Entity` 개념이니 이름에 `s`를 안붙인다
 
+## View
+
+* 등록과 수정에 차이가 없다면 `edit` 하나로 간다
+* 왠만하면 `ajax`를 이용하여 제자리에서 처리한다
+
 
 # DBMS
 
