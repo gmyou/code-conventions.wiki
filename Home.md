@@ -1,8 +1,10 @@
 Welcome to the code-convension wiki!
 
-# PHP
+# Language
 
-## Method(Function)
+## PHP
+
+### Method(Function)
 
 * url path에 해당되는 method는 영문 소문자와 `-`나 `_`를 사용한다
 
@@ -23,3 +25,20 @@ Welcome to the code-convension wiki!
     * 좋은예) function selectMemberInfoByIdx() {}
 
 * Private Method의 경우 앞에 `_`를 붙인다 
+
+### Model
+
+* 모델은 `Entity` 개념이니 이름에 `s`를 안붙인다
+
+
+# DBMS
+
+## SQL
+
+* join문의 경우 테이블 Alias를 t1, t2 처럼 하지 않는다
+
+> 중간에 추가로 넣기가 민망
+
+* PK는 `{table명}_idx`, FK도 마찬가지 (예, `{연관 table명}_idx`)
+
+> id, idx만 넣으면 Query문도 헷갈리고 Application단 작업시에도 헷갈린다
